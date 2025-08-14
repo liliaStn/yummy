@@ -1,0 +1,40 @@
+.container {
+    max-width: 1940px;
+    padding: 0 10px;
+}
+.advice-content-wrapper{
+    margin: 80px auto;
+    display: flex;
+    justify-content: space-around;
+    gap: 20px;
+}
+.advice-content{
+    width: 50%;
+}
+.advice-content h2 {
+    font-weight: 600;
+    font-size: 72px;
+    color: #F37F34;
+    width: 50%;
+    margin-bottom: 30px;
+}
+
+.advice-content span {
+    color: #774E2E;
+}
+.advice-content p {
+    width:80%;
+    color: #774E2E;
+    font-size: 16px;
+    margin-bottom: 60px;
+
+}
+.advice-content h3{
+    color: #673B19;
+    font-size: 24px;
+    font-weight: 600;
+}
+.advice-content ul{
+    color: #774E2E;
+    font-size: 16px;
+}
